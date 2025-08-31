@@ -1,0 +1,30 @@
+# Archivos y carpetas de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.log
+
+# Entorno virtual
+venv/
+.env/
+.venv/
+
+# Base de datos local (no subir nunca)
+db.sqlite3
+
+# Archivos de usuario/IDE
+.vscode/
+.idea/
+*.swp
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de media (subidas de usuarios)
+media/
+
+# Archivos estáticos generados
+staticfiles/
